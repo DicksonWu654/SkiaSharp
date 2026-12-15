@@ -63,7 +63,7 @@ EXAMPLES:
     ./get-skiasharp-pr.sh 1234 --list
 
     # One-liner (no repo clone needed):
-    curl -fsSL https://raw.githubusercontent.com/mono/SkiaSharp/main/scripts/get-skiasharp-pr.sh | bash -s -- 1234
+    curl -fsSL https://raw.githubusercontent.com/dotnet/SkiaSharp/main/scripts/get-skiasharp-pr.sh | bash -s -- 1234
 
     # Then add as NuGet source:
     dotnet nuget add source ~/.skiasharp/hives/pr-1234/packages --name skiasharp-pr-1234
