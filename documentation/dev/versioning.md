@@ -49,11 +49,12 @@ PR builds (`-pr.<number>.<short-date>.<revision>` versions) are **not**
 published to any NuGet feed. These builds are unsigned and only available as
 pipeline artifacts from the public Azure DevOps CI.
 
-**Download with a single command (no repo clone needed):**
+**Download without cloning the repository:**
 
 ```bash
 # Bash/Linux/macOS
-curl -fsSL https://raw.githubusercontent.com/dotnet/SkiaSharp/main/scripts/get-skiasharp-pr.sh | bash -s -- 1234
+curl -fsSL -o get-skiasharp-pr.sh https://raw.githubusercontent.com/dotnet/SkiaSharp/main/scripts/get-skiasharp-pr.sh
+bash get-skiasharp-pr.sh 1234
 ```
 
 ```powershell
