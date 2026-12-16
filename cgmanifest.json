@@ -306,7 +306,7 @@
         "type": "git",
         "git": {
           "repositoryUrl": "https://github.com/mono/skia.git",
-          "commitHash": "7ee3cab48b7b1a8324625988fcefea4eb23a8b92"
+          "commitHash": "7b2c7c8d18c8628c412ff955c7b89d6796f2dc04"
         }
       }
     },
@@ -321,7 +321,7 @@
         }
       },
       "chrome_milestone": 160,
-      "upstream_merge_commit": "5e3eff0d7fc48e7eeb2d6da3750671d3712551b3",
+      "upstream_merge_commit": "76fcf8104f8e39bf7944f168436a7b195afbeea3",
       "upstream_ref": "chrome/m160"
     }
   ]
